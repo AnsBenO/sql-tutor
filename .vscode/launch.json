@@ -1,0 +1,26 @@
+{
+	"configurations": [
+		{
+			"type": "java",
+			"name": "App",
+			"request": "launch",
+			"mainClass": "com.ansbeno.App",
+			"projectName": "sql-tutor"
+		},
+		{
+			"type": "java",
+			"name": "App",
+			"request": "launch",
+			"mainClass": "com.ansbeno.App",
+			"projectName": "sql-tutor_584572c3"
+		},
+		{
+			"type": "java",
+			"name": "CodeLens (Launch) - App",
+			"request": "launch",
+			"mainClass": "com.test.maven.App",
+			"console": "internalConsole",
+			"projectName": "my.app"
+		}
+	]
+}
